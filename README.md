@@ -159,7 +159,29 @@ EOF
 # show info about the service
 unicore info -c /tmp/unicore.preferences  https://localhost:8080/UNICORE/rest/core
 
-# run a short test executable 'id'
+# execute a short test command 'id' on the login node
 unicore exec -v -c /tmp/unicore.preferences -- id
 ```
 
+Running a simple batch job via "unicore run":
+
+
+```bash
+
+# create a simple job
+
+cat > date.job << EOF
+{
+  "Executable" : "date"
+}
+EOF
+
+# submit it
+
+unicore run -a -v -c /tmp/unicore.preferences date.job
+
+# list job(s)
+
+unicore list-jobs -l -v -c /tmp/unicore.preferences
+
+```
