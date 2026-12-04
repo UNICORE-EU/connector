@@ -1,6 +1,6 @@
 CONTAINER_NAME   = unicore-connector
-VERSION          = 0.0.3
-UNICORE-VERSION  = 11.2.0
+VERSION          = 0.0.4
+UNICORE-VERSION  = 11.3.0
 PATCH            = ""
 CONTAINER_REPO   = ghcr.io/unicore-eu
 CONTAINER        = $(CONTAINER_REPO)/$(CONTAINER_NAME)
